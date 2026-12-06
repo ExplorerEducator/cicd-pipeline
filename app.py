@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Good morning today is Sunday!!! hi to the Student Management System\n    This is a simple Flask application for managing student information.\n    "   
+    return "Good morning today is Sunday!!! hi to the Student Management System\n This works fine!!! This is a simple Flask application for managing student information.\n    "   
     
 
 if __name__ == "__main__":
