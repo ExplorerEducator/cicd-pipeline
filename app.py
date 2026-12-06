@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "bla bla bla student information.This is my second Jenkins project pipeline\n    "   
+    return "Good morning today is Sunday!!! hi Hello World, Today is Sundayyyyyyyyyyyyyyyyyyyyyyy!!!!!!!!!!!!!!! to the Student Management System\n This works fine!!! This is a simple Flask application for managing student information.This is my second Jenkins project pipeline\n    "   
     
 
 if __name__ == "__main__":
